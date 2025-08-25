@@ -1,4 +1,4 @@
-const SCRIPT_URL = "YOUR_DEPLOYED_WEBAPP_URL"; // Replace with your Apps Script URL
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwHFslC5w97Yx_kw-BYCkkFsqt0NmW4CZkOumepGHh4b_ICS0I2KFxfRRJeEXhnzw/exec"; // Replace with your Apps Script URL
 
 document.getElementById("trialForm").addEventListener("submit", function(e) {
   e.preventDefault();
